@@ -7,7 +7,7 @@
 // Número do WhatsApp com DDI + DDD, só números. Ex.: '5547999998888'
 // ⚠ PLACEHOLDER: ainda não temos o número real. Enquanto estiver vazio,
 // os botões de agendar mostram um aviso em vez de abrir o WhatsApp.
-const WHATSAPP_NUMERO = '';
+const WHATSAPP_NUMERO = '5541997030662';
 const WHATSAPP_MENSAGEM = 'Olá, Cleo! Vim pelo site e gostaria de agendar um horário.';
 
 // Endereço usado no mapa e no botão "Como chegar"
