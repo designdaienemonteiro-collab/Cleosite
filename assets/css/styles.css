@@ -252,9 +252,9 @@ p { margin: 0 0 1em; }
 
 /* ---------- Galeria ---------- */
 .gallery { background: var(--sand); padding: 0 0 clamp(4rem, 8vw, 6rem); overflow: hidden; }
-.gallery__label { text-align: center; font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--caramelo-dark); margin-bottom: 1.8rem; }
+.gallery__label { padding-inline: 1.5rem; text-align: center; font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--caramelo-dark); margin-bottom: 1.8rem; }
 .gallery__row { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
-.gallery__track { display: flex; align-items: flex-start; width: max-content; animation: marquee 110s linear infinite; }
+.gallery__track { display: flex; align-items: flex-start; width: max-content; animation: marquee 95s linear infinite; }
 .gallery__row:hover .gallery__track { animation-play-state: paused; }
 .gallery__track img { flex: none; margin-right: 1.2rem; height: clamp(220px, 28vw, 340px); width: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; transition: transform .6s var(--ease), filter .6s; filter: saturate(.92); }
 .gallery__track img:nth-child(even) { margin-top: 2.2rem; }

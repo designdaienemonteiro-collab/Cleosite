@@ -237,12 +237,12 @@ soundBtn.addEventListener('click', () => {
 
 /* ---------- Carrossel em looping infinito ---------- */
 // A animação anda até a metade da fileira e recomeça. Por isso as fotos são repetidas
-// 4 vezes (duas metades idênticas), sempre mais largas que a tela.
+// 2 vezes (duas metades idênticas), cada uma mais larga que a tela.
 const galeria = $('.gallery__track');
 if (galeria) {
   const fotos = [...galeria.children];
   fotos.forEach((img) => { img.loading = 'eager'; });
-  for (let i = 0; i < 3; i++) {
+  for (let i = 0; i < 1; i++) {
     fotos.forEach((img) => {
       const copia = img.cloneNode(true);
       copia.alt = '';
