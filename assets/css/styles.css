@@ -386,7 +386,7 @@ p { margin: 0 0 1em; }
 .cta__place { margin: 2.2rem auto 0 !important; font-size: .74rem !important; letter-spacing: .32em; text-transform: uppercase; color: var(--creme) !important; font-weight: 500 !important; }
 
 /* ---------- Footer ---------- */
-.footer { background: var(--gelo); color: rgba(246,241,234,.7); padding: 3.5rem 0 2.5rem; text-align: center; font-size: .85rem; }
+.footer { background: var(--gelo); color: rgba(246,241,234,.7); padding: 3.5rem 0 6.5rem; text-align: center; font-size: .85rem; }
 .footer__logo { width: 170px; margin: 0 auto 1.6rem; opacity: .9; }
 .footer p { margin: .3rem 0; }
 .footer__copy { font-size: .75rem; opacity: .7; margin-top: 1rem !important; }
