@@ -16,7 +16,11 @@ const ENDERECO = 'Rua Rio do Sul, Ubatuba, São Francisco do Sul - SC';
 // Depoimentos REAIS de clientes. Enquanto a lista estiver vazia,
 // a página mostra espaços reservados. Exemplo de item:
 // { nome: 'Nome da cliente', servico: 'Alongamento em Gel', texto: 'O que ela disse…', estrelas: 5 },
-const DEPOIMENTOS = [];
+const DEPOIMENTOS = [
+  { nome: 'Fernanda', texto: 'Adorei o atendimento e as minhas unhas ficaram incríveis.' },
+  { nome: 'Daiene Monteiro', texto: 'Muitas opções de esmaltes em gel e decorações, e o atendimento incrível.' },
+  { nome: 'Eloise', texto: 'Adorei o espaço e ela é muito simpática.' },
+];
 
 /* ---------------------------------------------- */
 
@@ -139,7 +143,7 @@ function renderDepoimentos() {
     box.innerHTML = DEPOIMENTOS.map((d, i) => `
       <figure class="testimonial" data-reveal="up" style="--d:${i * 0.1}s">
         <div class="testimonial__quote" aria-hidden="true">“</div>
-        <div class="testimonial__stars" aria-label="${d.estrelas || 5} de 5 estrelas">${'★'.repeat(d.estrelas || 5)}</div>
+        ${d.estrelas ? `<div class="testimonial__stars" aria-label="${d.estrelas} de 5 estrelas">${'★'.repeat(d.estrelas)}</div>` : ''}
         <blockquote>${d.texto}</blockquote>
         <figcaption class="testimonial__who">
           <span class="testimonial__avatar" aria-hidden="true">${d.nome.trim()[0]}</span>
