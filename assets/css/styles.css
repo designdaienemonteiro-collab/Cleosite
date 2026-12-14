@@ -207,8 +207,8 @@ p { margin: 0 0 1em; }
 
 /* ---------- Sobre ---------- */
 .about { background: var(--cafe); color: var(--off); overflow: hidden; padding: 0; }
-.about .about__grid { width: 100%; margin: 0; display: grid; grid-template-columns: 50% 1fr; align-items: stretch; min-height: max(calc(100vh - var(--header-h)), 41vw); min-height: max(calc(100svh - var(--header-h)), 41vw); }
-.about__media { position: relative; }
+.about .about__grid { width: 100%; margin: 0; display: grid; grid-template-columns: 48% 1fr; align-items: stretch; }
+.about__media { position: relative; aspect-ratio: 3 / 4; } /* mesma proporção da foto: aparece inteira */
 .about__text { position: relative; }
 .about__text { position: relative; }
 .arch--about { position: absolute; inset: 0; border-radius: 0; }
@@ -455,8 +455,6 @@ p { margin: 0 0 1em; }
   .cta__photo { height: min(68svh, 133vw); }
 
   .about .about__grid { grid-template-columns: 1fr; min-height: 0; }
-  .about__media { height: min(52svh, 110vw); }
-  .arch--about img { object-position: 50% 24%; }
   .about__text { padding-block: 2rem 2.5rem; }
 
   .safety .safety__grid { grid-template-columns: 1fr; min-height: 0; }
