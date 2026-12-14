@@ -225,7 +225,7 @@ p { margin: 0 0 1em; }
 .signature span { color: var(--caramelo); display: inline-block; animation: beat 2.4s ease-in-out infinite; }
 
 /* ---------- Galeria ---------- */
-.gallery { background: var(--sand); padding: 0 0 clamp(4rem, 8vw, 6rem); overflow: hidden; }
+.gallery { background: var(--sand); padding: clamp(4rem, 8vw, 6rem) 0; overflow: hidden; }
 .gallery__label { padding-inline: 1.5rem; text-align: center; font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--caramelo-dark); margin-bottom: 1.8rem; }
 .gallery__row { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .gallery__track { display: flex; align-items: flex-start; width: max-content; animation: marquee 127s linear infinite; }
