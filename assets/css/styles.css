@@ -505,4 +505,6 @@ p { margin: 0 0 1em; }
 @media (min-width: 881px) {
   html { font-size: 87.5%; }
   :root { --container: 1060px; --header-h: 68px; }
+  .title:not(.title--xl) { font-size: clamp(1.8rem, 2.7vw, 2.5rem); }
+  .title.title--xl { font-size: clamp(2rem, 3.4vw, 3.2rem); }
 }
