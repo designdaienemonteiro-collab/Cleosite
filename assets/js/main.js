@@ -164,6 +164,25 @@ function renderDepoimentos() {
 renderDepoimentos();
 observeReveal();
 
+/* ---------- Nunca deixar uma palavra sozinha na última linha ---------- */
+// Une as duas últimas palavras de cada texto com um espaço que não quebra.
+$$('h1:not([data-split]), h2, h3, h4, p, li, blockquote').forEach((el) => {
+  if (el.querySelector('h1, h2, h3, h4, p, ul, ol')) return;
+  const nos = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  const textos = [];
+  while (nos.nextNode()) textos.push(nos.currentNode);
+  let temPalavraDepois = false;
+  for (let i = textos.length - 1; i >= 0; i--) {
+    const t = textos[i].textContent;
+    for (let j = t.length - 1; j >= 0; j--) {
+      if (!' \t\r\n'.includes(t[j])) { temPalavraDepois = true; continue; }
+      if (!temPalavraDepois) continue;
+      textos[i].textContent = t.slice(0, j + 1).trimEnd() + ' ' + t.slice(j + 1);
+      return;
+    }
+  }
+});
+
 /* ---------- Parallax suave nas fotos ---------- */
 const parallaxEls = $$('[data-parallax]');
 if (!reduceMotion && parallaxEls.length) {

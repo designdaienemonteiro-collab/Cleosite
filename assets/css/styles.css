@@ -508,3 +508,7 @@ p { margin: 0 0 1em; }
   .title:not(.title--xl) { font-size: clamp(1.8rem, 2.7vw, 2.5rem); }
   .title.title--xl { font-size: clamp(2rem, 3.4vw, 3.2rem); }
 }
+
+/* ---------- Linhas equilibradas: sem palavra sozinha ---------- */
+h1, h2, h3, h4, p, li, blockquote { text-wrap: balance; }
+@media (max-width: 640px) { .title.title--xl { font-size: clamp(1.75rem, 8vw, 2.3rem); } }
