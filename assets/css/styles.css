@@ -163,7 +163,7 @@ p { margin: 0 0 1em; }
 .hero__lead { max-width: 34rem; font-size: clamp(1rem, 1.3vw, 1.1rem); color: rgba(246,241,234,.82); font-weight: 300; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.2rem; }
 
-.arch { margin: 0; overflow: hidden; border-radius: 999px 999px var(--radius) var(--radius); position: relative; background: var(--chocolate); }
+.arch { margin: 0; overflow: hidden; border-radius: var(--radius); position: relative; background: var(--chocolate); }
 .arch img { width: 100%; height: 118%; object-fit: cover; will-change: transform; }
 .badge { position: absolute; right: -9%; top: -5%; width: 132px; height: 132px; display: grid; place-items: center; }
 .badge__ring { position: absolute; inset: 0; animation: spin 22s linear infinite; }
@@ -401,9 +401,9 @@ p { margin: 0 0 1em; }
 [data-reveal="up"] { transform: translateY(40px); }
 [data-reveal="left"] { transform: translateX(-50px); }
 [data-reveal="right"] { transform: translateX(50px); }
-[data-reveal="scale"] { transform: scale(.92); clip-path: inset(12% 0 0 0 round 999px 999px 22px 22px); transition: opacity 1.2s var(--ease) var(--d,0s), transform 1.4s var(--ease) var(--d,0s), clip-path 1.4s var(--ease) var(--d,0s); }
+[data-reveal="scale"] { transform: scale(.92); clip-path: inset(12% 0 0 0 round 22px); transition: opacity 1.2s var(--ease) var(--d,0s), transform 1.4s var(--ease) var(--d,0s), clip-path 1.4s var(--ease) var(--d,0s); }
 [data-reveal].is-in { opacity: 1; transform: none; }
-[data-reveal="scale"].is-in { clip-path: inset(0 0 0 0 round 999px 999px 22px 22px); }
+[data-reveal="scale"].is-in { clip-path: inset(0 0 0 0 round 22px); }
 
 /* título do banner linha a linha */
 [data-split] .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
