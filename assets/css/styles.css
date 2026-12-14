@@ -468,8 +468,8 @@ p { margin: 0 0 1em; }
   .services__grid .service:last-child { display: block; }
   .service__img, .services__grid .service:last-child .service__img { aspect-ratio: 4 / 4.4; height: auto; }
   .services__grid .service .service__img img { transform: none; }
-  .services__grid .service:nth-child(1) .service__img img { object-position: 50% 100%; }
-  .services__grid .service:nth-child(2) .service__img img { object-position: 50% 65%; }
+  .services__grid .service:nth-child(1) .service__img img { object-position: 50% 65%; }
+  .services__grid .service:nth-child(2) .service__img img { object-position: 50% 100%; }
   .services__grid .service:nth-child(3) .service__img img { object-position: 50% 75%; }
   .gallery__track { animation-duration: 85s; }
   .location__ctas .btn { width: 100%; }
