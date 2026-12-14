@@ -513,3 +513,14 @@ p { margin: 0 0 1em; }
 /* ---------- Linhas equilibradas: sem palavra sozinha ---------- */
 h1, h2, h3, h4, p, li, blockquote { text-wrap: balance; }
 @media (max-width: 640px) { .title.title--xl { font-size: clamp(1.75rem, 8vw, 2.3rem); } }
+
+/* Sobre no computador: texto maior e em coluna mais estreita, para preencher a altura da foto */
+@media (min-width: 881px) {
+  .about .about__text { max-width: 620px; }
+  .about .about__text .title { font-size: clamp(1.9rem, 3vw, 3.1rem); margin-bottom: 1.2rem; }
+  .about .about__text .eyebrow { font-size: .85rem; margin-bottom: 1.2rem; }
+  .about .about__text .prose p { font-size: clamp(.9rem, 1.2vw, 1.25rem); line-height: 1.7; margin-bottom: .85em; }
+  .about .about__text .chips { margin-top: 1.4rem; }
+  .about .about__text .chips li { font-size: .76rem; padding: .45rem .9rem; }
+  .about .about__text .signature { font-size: clamp(1.4rem, 1.9vw, 2rem); margin-top: 1.3rem; }
+}
