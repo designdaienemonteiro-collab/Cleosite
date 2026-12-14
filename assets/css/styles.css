@@ -500,3 +500,9 @@ p { margin: 0 0 1em; }
 @media (max-width: 640px) and (orientation: portrait) {
   .hero { min-height: max(100svh, 228vw, 930px); }
 }
+
+/* ---------- Escala no computador: tudo um pouco menor, na mesma proporção ---------- */
+@media (min-width: 881px) {
+  html { font-size: 87.5%; }
+  :root { --container: 1060px; --header-h: 68px; }
+}
