@@ -53,7 +53,10 @@
   <main id="conteudo">
     <!-- ============ BANNER PRINCIPAL ============ -->
     <section class="hero" id="inicio">
-      <div class="hero__glow" aria-hidden="true"></div>
+      <picture class="hero__bg">
+        <source media="(max-width: 880px) and (orientation: portrait)" srcset="assets/img/hero-mobile.webp" width="1080" height="2479" />
+        <img src="assets/img/hero-desktop.webp" alt="Cleo Duarte, nail designer em São Francisco do Sul, mostrando produtos para unhas em gel" width="2400" height="1327" fetchpriority="high" />
+      </picture>
       <div class="container hero__grid">
         <div class="hero__text">
           <p class="eyebrow eyebrow--light" data-reveal="up">Nail Designer em São Francisco do Sul – SC</p>
@@ -68,21 +71,6 @@
           </div>
         </div>
 
-        <div class="hero__media">
-          <figure class="arch arch--hero" data-reveal="scale" style="--d:.2s">
-            <img src="assets/img/banner-unhas-6.webp" alt="Unhas amendoadas em tom nude com pedrarias feitas por Cleo Duarte, nail designer em São Francisco do Sul" width="990" height="1100" fetchpriority="high" />
-          </figure>
-          <figure class="hero__float" data-reveal="up" style="--d:.55s">
-            <img src="assets/img/blindagem.webp" alt="Unhas com acabamento em gel cintilante" data-parallax="0.08" loading="lazy" width="618" height="1100" />
-          </figure>
-          <div class="badge" aria-hidden="true">
-            <svg viewBox="0 0 200 200" class="badge__ring">
-              <defs><path id="circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
-              <text><textPath href="#circle">CLEO DUARTE • NAIL DESIGNER • CLEO DUARTE • NAIL DESIGNER • </textPath></text>
-            </svg>
-            <img src="assets/img/monograma-light.png" alt="" class="badge__mono" />
-          </div>
-        </div>
       </div>
       <a href="#servicos" class="scroll-cue" aria-label="Rolar para os serviços"><span></span></a>
     </section>
@@ -143,7 +131,7 @@
       <div class="container about__grid">
         <div class="about__media">
           <figure class="arch arch--about" data-reveal="left">
-            <img src="assets/img/espaco-1.webp" alt="Mesa de atendimento do espaço Cleo Duarte Nail Designer" loading="lazy" data-parallax="-0.05" width="825" height="1100" />
+            <img src="assets/img/sobre-cleo.webp" alt="Cleonice Mariano Duarte, nail designer, calçando as luvas" loading="lazy" width="900" height="1200" />
           </figure>
           <figure class="about__cert" data-reveal="up" style="--d:.25s">
             <img src="assets/img/certificado.webp" alt="Certificado de conclusão de Cleonice Mariano Duarte pelo Instituto Nails Ventura" loading="lazy" width="825" height="1100" />
@@ -293,6 +281,7 @@
     <section class="cta" id="agendar">
       <img src="assets/img/monograma-caramel.png" alt="" class="cta__mono" aria-hidden="true" />
       <div class="container cta__inner">
+        <div class="cta__text">
         <h2 class="title title--xl" data-reveal="up">Suas unhas merecem esse <em>cuidado!</em></h2>
         <p data-reveal="up" style="--d:.12s">Agende seu horário e descubra o resultado de um trabalho feito com técnica, dedicação e carinho.</p>
         <div data-reveal="up" style="--d:.24s">
@@ -302,6 +291,10 @@
           </a>
         </div>
         <p class="cta__place" data-reveal="up" style="--d:.34s">Instituto Nails Ventura</p>
+        </div>
+        <figure class="cta__photo" data-reveal="up" style="--d:.2s">
+          <img src="assets/img/cta-cleo.webp" alt="Atendimento com lixadeira elétrica na mesa de nail designer" loading="lazy" width="900" height="1200" />
+        </figure>
       </div>
     </section>
   </main>
