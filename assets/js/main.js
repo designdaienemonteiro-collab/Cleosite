@@ -239,20 +239,12 @@ function abrirMapa() {
 btnMapa.addEventListener('click', abrirMapa);
 $('.map__static').addEventListener('click', abrirMapa);
 
-/* ---------- Vídeo: toca quando aparece, som opcional ---------- */
+/* ---------- Vídeo: toca sem som quando aparece ---------- */
 const reel = $('#reel');
-const soundBtn = $('#reel-sound');
 const videoObs = new IntersectionObserver(([en]) => {
   if (en.isIntersecting) { reel.play().catch(() => {}); } else { reel.pause(); }
 }, { threshold: 0.3 });
 videoObs.observe(reel);
-
-soundBtn.addEventListener('click', () => {
-  reel.muted = !reel.muted;
-  soundBtn.setAttribute('aria-pressed', String(!reel.muted));
-  soundBtn.setAttribute('aria-label', reel.muted ? 'Ativar som do vídeo' : 'Desativar som do vídeo');
-  if (!reel.muted) reel.play().catch(() => {});
-});
 
 /* ---------- Carrossel em looping infinito ---------- */
 // A animação anda até a metade da fileira e recomeça. Por isso as fotos são repetidas
