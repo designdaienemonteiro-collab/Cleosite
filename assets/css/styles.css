@@ -215,13 +215,12 @@ p { margin: 0 0 1em; }
 .arch--about img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .about__cert {
   position: absolute; right: 1.2rem; bottom: 1.2rem; width: clamp(96px, 9vw, 135px); margin: 0;
-  background: #fff; padding: .5rem .5rem .7rem; border-radius: 12px; box-shadow: var(--shadow);
+  background: #fff; padding: .5rem; border-radius: 12px; box-shadow: var(--shadow);
   transform: rotate(3deg); transition: transform .6s var(--ease);
 }
 .about__text { align-self: center; max-width: 720px; padding: clamp(1.5rem, 4vh, 3.5rem) clamp(1.5rem, 5vw, 5rem); }
 .about__cert:hover { transform: rotate(0) scale(1.03); }
 .about__cert img { border-radius: 7px; aspect-ratio: 3 / 3.6; object-fit: cover; width: 100%; }
-.about__cert figcaption { font-size: .55rem; letter-spacing: .1em; text-transform: uppercase; text-align: center; margin-top: .45rem; color: var(--muted); font-weight: 500; line-height: 1.4; }
 .about .eyebrow { color: var(--creme); margin-bottom: .8rem; }
 .about .title { font-size: clamp(1.8rem, min(3.2vw, 5.4vh), 2.9rem); margin-bottom: clamp(.8rem, 2.4vh, 1.6rem); }
 .about .title em { color: var(--creme); }
@@ -460,7 +459,6 @@ p { margin: 0 0 1em; }
   .about__media { height: min(52svh, 110vw); }
   .arch--about img { object-position: 50% 24%; }
   .about__cert { width: 84px; right: .9rem; bottom: .9rem; }
-  .about__cert figcaption { display: none; }
   .about__text { padding-block: 2rem 2.5rem; }
   .about__mono { top: auto; bottom: 2%; transform: none; height: auto; width: 85%; max-width: 85%; }
 
