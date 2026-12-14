@@ -207,12 +207,12 @@ p { margin: 0 0 1em; }
 
 /* ---------- Sobre ---------- */
 .about { background: var(--cafe); color: var(--off); overflow: hidden; padding: 0; }
-.about .about__grid { width: 100%; margin: 0; display: grid; grid-template-columns: 46% 1fr; align-items: stretch; min-height: min(61.3vw, 1100px); }
+.about .about__grid { width: 100%; margin: 0; display: grid; grid-template-columns: 44% 1fr; align-items: stretch; min-height: calc(100vh - var(--header-h)); min-height: calc(100svh - var(--header-h)); }
 .about__media { position: relative; }
 .about__text { position: relative; }
 .about__text { position: relative; }
 .arch--about { position: absolute; inset: 0; border-radius: 0; }
-.arch--about img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.arch--about img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .about__text { align-self: center; max-width: 720px; padding: clamp(1.5rem, 4vh, 3.5rem) clamp(1.5rem, 5vw, 5rem); }
 .about .eyebrow { color: var(--creme); margin-bottom: .8rem; }
 .about .title { font-size: clamp(1.8rem, min(3.2vw, 5.4vh), 2.9rem); margin-bottom: clamp(.8rem, 2.4vh, 1.6rem); }
