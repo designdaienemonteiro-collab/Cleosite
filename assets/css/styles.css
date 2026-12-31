@@ -198,6 +198,8 @@ p { margin: 0 0 1em; }
 .service__img { aspect-ratio: 4 / 4.6; overflow: hidden; }
 .service__img img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); transition: transform 1.2s var(--ease); }
 .service:hover .service__img img { transform: scale(1.12); }
+.service:nth-child(2) .service__img img { object-position: 50% 60%; }
+.service:nth-child(3) .service__img img { object-position: 50% 90%; }
 .service__body { padding: 1.8rem 1.8rem 2.2rem; }
 .service__num { font-family: var(--serif); font-style: italic; color: var(--caramelo-dark); font-size: 1rem; display: inline-flex; align-items: center; gap: .7rem; }
 .service__num::after { content: ""; width: 26px; height: 1px; background: currentColor; transition: width .6s var(--ease); }
@@ -471,8 +473,8 @@ p { margin: 0 0 1em; }
   .service__img, .services__grid .service:last-child .service__img { aspect-ratio: 4 / 4.4; height: auto; }
   .services__grid .service .service__img img { transform: none; }
   .services__grid .service:nth-child(1) .service__img img { object-position: 50% 65%; }
-  .services__grid .service:nth-child(2) .service__img img { object-position: 50% 100%; }
-  .services__grid .service:nth-child(3) .service__img img { object-position: 50% 75%; }
+  .services__grid .service:nth-child(2) .service__img img { object-position: 50% 60%; }
+  .services__grid .service:nth-child(3) .service__img img { object-position: 50% 90%; }
   .gallery__track { animation-duration: calc(var(--fotos, 16) * 5.31s); }
   .location__ctas .btn { width: 100%; }
   .btn--big { width: 100%; padding-inline: 1.2rem; }
