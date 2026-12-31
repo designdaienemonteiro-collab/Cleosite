@@ -249,16 +249,31 @@ videoObs.observe(reel);
 /* ---------- Carrossel em looping infinito ---------- */
 // A animação anda até a metade da fileira e recomeça. Por isso as fotos são repetidas
 // 2 vezes (duas metades idênticas), cada uma mais larga que a tela.
+// Com número ímpar de fotos, cada metade leva a lista 2 vezes: assim o sobe e desce
+// das fotos continua alternado e não há pulo ao recomeçar.
 const galeria = $('.gallery__track');
 if (galeria) {
   const fotos = [...galeria.children];
   fotos.forEach((img) => { img.loading = 'eager'; });
-  for (let i = 0; i < 1; i++) {
+  const porMetade = fotos.length % 2 ? 2 : 1;
+  galeria.style.setProperty('--fotos', fotos.length * porMetade);
+  for (let i = 1; i < porMetade * 2; i++) {
     fotos.forEach((img) => {
       const copia = img.cloneNode(true);
       copia.alt = '';
       copia.setAttribute('aria-hidden', 'true');
       galeria.appendChild(copia);
     });
+  }
+  // Só começa a andar quando aparece na tela, para as primeiras fotos serem vistas.
+  if ('IntersectionObserver' in window) {
+    galeria.classList.add('is-waiting');
+    const inicio = new IntersectionObserver((entradas) => {
+      if (entradas.some((e) => e.isIntersecting)) {
+        galeria.classList.remove('is-waiting');
+        inicio.disconnect();
+      }
+    }, { threshold: 0.5 });
+    inicio.observe(galeria.parentElement);
   }
 }
